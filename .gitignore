@@ -1,0 +1,4 @@
+# ignore Mac system files
+*.dSYM
+# build directory
+build
